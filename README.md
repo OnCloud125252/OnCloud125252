@@ -38,12 +38,21 @@ In my role as Chief Technology Officer and Full-Stack Developer at Lazco Studio,
 I have invested considerable time honing my coding abilities and am eager to share my knowledge with others. By teaching coding, I hope to make programming more approachable and empowering for all. Please take a look at my repositories and resources that showcase my dedication to coding education.
 
 # [🛠 My Projects](https://on-cloud.tw/project)
-## [NewMD](https://github.com/NewMD-org)
-A beautiful version of Mingdao high school's timetable website.
+## [MingdaoSIG](https://github.com/MingdaoSIG)
 
-***🌟 Now available on [newmd.eu.org](https://newmd.eu.org)***
+***🌟 Now available on [sig.mingdao.edu.tw](https://sig.mingdao.edu.tw)***
 
-[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=NewMD-org&repo=NewMD-Frontend-Next&show_owner=true&theme=onedark)](https://github.com/NewMD-org/NewMD-Frontend-Next)
+提供明道中學學生一個討論各種話題的空間，學生可以像在 Facebook、Instagram 一樣在平台上分享自己在特定領域的想法，其他同學可以在貼文底下留言討論。
+
+這個平台是由學生組成的開發團隊所開發完成，包括網站設計、網頁前端製作、網頁後端製作以及所需的資料庫，全部都是由學生自行架設。
+
+### [MingdaoSIG-Backend](https://github.com/MingdaoSIG/MingdaoSIG-Backend)
+
+[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=MingdaoSIG&repo=MingdaoSIG-Backend&show_owner=true&theme=onedark)](https://github.com/MingdaoSIG/MingdaoSIG-Backend)
+
+### [MingdaoSIG-Frontend](https://github.com/MingdaoSIG/MingdaoSIG-Frontend)
+
+[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=MingdaoSIG&repo=MingdaoSIG-Frontend&show_owner=true&theme=onedark)](https://github.com/MingdaoSIG/MingdaoSIG-Frontend)
 
 ## [VirtFusion](https://github.com/Lazco-Studio/VirtFusion)
 A TypeScript client for interacting with the VirtFusion API.
@@ -62,6 +71,13 @@ Component Manager (cm) is a sophisticated tool developed in Golang, specifically
 The Discord Bot Template is a powerful starting point for creating a feature-rich Discord bot, utilizing modern slash commands.
 
 [![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=OnCloud125252&repo=Discord-Bot-Template&theme=onedark)](https://github.com/OnCloud125252/Discord-Bot-Template)
+
+## [NewMD](https://github.com/NewMD-org)
+A beautiful version of Mingdao high school's timetable website.
+
+***🌟 Now available on [newmd.eu.org](https://newmd.eu.org)***
+
+[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=NewMD-org&repo=NewMD-Frontend-Next&show_owner=true&theme=onedark)](https://github.com/NewMD-org/NewMD-Frontend-Next)
 
 ## [Spacedesk Viewer](https://github.com/OnCloud125252/Spacedesk-Viewer)
 A spacedesk client that can be used offline.
