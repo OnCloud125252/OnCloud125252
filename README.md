@@ -12,16 +12,14 @@
   </a>
   </span>
   <a href="https://on-cloud.tw/project" target="_blank">
-    <img align="right" width="30%" src="https://github-readme-stats.on-cloud.eu.org/api/top-langs/?username=OnCloud125252&langs_count=8&theme=onedark" title="Alex's Most Used Programing Languages">
+    <img align="right" width="30%" src="https://github-readme-stats.on-cloud.eu.org/api/top-langs/?username=OnCloud125252&langs_count=9&theme=onedark" title="Alex's Most Used Programing Languages">
   </a>
   </p>
   <div>
-    <h4>
-      <li>🧑‍💻 Full Stack Developer</li>
-      <li>💻 System Design</li>
-      <li>🌐 Network Engineer</li>
-      <li>🛠 JavaScript, TypeScript, Next.JS, NestJS, MongoDB, Docker, PVE</li>
-    </h4>
+    <h4>🧑‍💻 Full Stack Developer</h4>
+    <h4>💻 System Design</h4>
+    <h4>🌐 Network Engineer</h4>
+    <h4>🛠 JavaScript, TypeScript, Next.JS, NestJS, MongoDB, Docker, PVE</h4>
   </div>
 </div>
 
