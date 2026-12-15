@@ -16,79 +16,89 @@
   </a>
   </p>
   <div>
-    <h4>🧑‍💻 Full Stack Developer</h4>
-    <h4>💻 System Design</h4>
-    <h4>🌐 Network Engineer</h4>
-    <h4>🛠 JavaScript, TypeScript, Next.JS, NestJS, MongoDB, Docker, PVE</h4>
+    <h4>☁️ Platform Engineer</h4>
+    <h4>🧑‍💻 Full-Stack Developer</h4>
+    <h4>🤖 AI-Assisted Development</h4>
+    <h4>🛠 Go, TypeScript, Bun, Next.js, PostgreSQL, Kubernetes, Proxmox VE</h4>
   </div>
 </div>
 
 # [👋 About Me](https://on-cloud.tw/about)
-- `Chief Technology Officer` @ [Lazco Studio LTD](https://github.com/Lazco-Studio)
-- `Full-Stack Developer` @ [Mingdao SIG](https://github.com/MingdaoSIG)
 
 Greetings 👋
 
-I'm Alex, a dedicated student with a deep passion for coding, computers, and electronics. I am currently expanding my skills in system design and web development.
+I'm Alex, a platform and full-stack engineer from Taipei, Taiwan.
+I work on cloud infrastructure, containerized deployment, and platform reliability.
+I study Electrical Engineering at Tamkang University.
 
-In my role as Chief Technology Officer and Full-Stack Developer at Lazco Studio, I oversee server management, deployment, and the creation of backend applications.
+Now I am the `Chief Technology Officer` @ [Lazco](https://lazco.tw) ([GitHub](https://github.com/Lazco-Corporation)).
+Lazco is a Taiwan cloud provider that runs its own network (AS131630) and its own cloud platform, Lazco Cloud.
 
-I have invested considerable time honing my coding abilities and am eager to share my knowledge with others. By teaching coding, I hope to make programming more approachable and empowering for all. Please take a look at my repositories and resources that showcase my dedication to coding education.
+Before that:
+
+- `Platform Engineer Intern` @ [Zeabur](https://zeabur.com) (Apr to Jun 2026): database backup and restore, and multi-cloud server provisioning with Go and Kubernetes.
+- `Chief Technology Officer` @ Lazco (2022 to 2026): led technology in its early years, from the first VPS tooling to internal products.
+- `Co-founder & CTO` @ PickTrip (2024 to 2025): AI travel planning, top 5% of a Y Combinator batch.
+- `Technical Director` @ [Mingdao SIG](https://github.com/MingdaoSIG) (2023 to 2025): a campus community platform for 1,000+ students and teachers.
+
+I like to trace a problem from a user report to its root cause.
+Then I turn the fix into docs, rules, and automation, so it does not happen again.
+Lately I build tools for coding agents: extensions, skills, and rules.
+
+I also teach backend, security, and AI courses at school clubs and hackathon camps.
 
 # [🛠 My Projects](https://on-cloud.tw/project)
-## [MingdaoSIG](https://github.com/MingdaoSIG)
 
-***🌟 Now available on [sig.mingdao.edu.tw](https://sig.mingdao.edu.tw)***
+## 🤖 Coding Agent Tools
 
-提供明道中學學生一個討論各種話題的空間，學生可以像在 Facebook、Instagram 一樣在平台上分享自己在特定領域的想法，其他同學可以在貼文底下留言討論。
+Extensions for the [pi](https://pi.dev) coding agent, published on npm under `@lazco`:
 
-這個平台是由學生組成的開發團隊所開發完成，包括網站設計、網頁前端製作、網頁後端製作以及所需的資料庫，全部都是由學生自行架設。
+| Extension | What it does |
+| --- | --- |
+| [pi-rich-model-selector](https://github.com/Lazco-Corporation/pi-rich-model-selector) | A model picker with context size, price, thinking level, and key state |
+| [pi-rules](https://github.com/Lazco-Corporation/pi-rules) | Load Markdown rules into the agent context, for the whole project or for matching files |
+| [pi-side-chat](https://github.com/Lazco-Corporation/pi-side-chat) | `/side` and `/btw` open a side chat beside the main thread |
+| [pi-recap](https://github.com/Lazco-Corporation/pi-recap) | `/recap` and `/summary` show where the conversation stands, in a popup |
+| [pi-image-budget](https://github.com/Lazco-Corporation/pi-image-budget) | Keep old images from filling the provider request size limit |
 
-### [MingdaoSIG-Backend](https://github.com/MingdaoSIG/MingdaoSIG-Backend)
+Other tools for coding agents:
 
-[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=MingdaoSIG&repo=MingdaoSIG-Backend&show_owner=true&theme=onedark)](https://github.com/MingdaoSIG/MingdaoSIG-Backend)
+| Project | What it does |
+| --- | --- |
+| [dotagents](https://github.com/OnCloud125252/dotagents) | Skills, rules, and a global `AGENTS.md` for coding agents. Works with pi and Claude Code |
+| [cpa-secretguard](https://github.com/OnCloud125252/cpa-secretguard) | A CLIProxyAPI plugin that replaces secrets in model API requests with placeholders, and restores them in responses |
 
-### [MingdaoSIG-Frontend](https://github.com/MingdaoSIG/MingdaoSIG-Frontend)
+## ☁️ Cloud & Infrastructure
 
-[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=MingdaoSIG&repo=MingdaoSIG-Frontend&show_owner=true&theme=onedark)](https://github.com/MingdaoSIG/MingdaoSIG-Frontend)
+| Project | What it does |
+| --- | --- |
+| [Lazco Cloud CLI](https://github.com/Lazco-Corporation/cloud-cli) | Manage Lazco Cloud resources from a terminal, a script, or an AI agent. Includes a local MCP server |
+| [VirtFusion](https://github.com/Lazco-Corporation/VirtFusion) | A TypeScript client for the VirtFusion API. Available as the [virtfusion](https://www.npmjs.com/package/virtfusion) npm package |
+| [Component Manager](https://github.com/Lazco-Corporation/Component-Manager) | A Go CLI that manages reusable JS, TS, and React components from remote repositories |
 
-## [VirtFusion](https://github.com/Lazco-Studio/VirtFusion)
-A TypeScript client for interacting with the VirtFusion API.
+## 🧰 Developer Tools
 
-***🌟 Now available as [virtfusion npm package](https://www.npmjs.com/package/virtfusion)***
+| Project | What it does |
+| --- | --- |
+| [CustomRC](https://github.com/OnCloud125252/CustomRC) | Split a large `.bashrc` or `.zshrc` into modules, with a cache for fast shell startup |
+| [TempChrome](https://github.com/OnCloud125252/TempChrome) | Start Chromium with a throwaway profile that leaves no trace |
+| [LLM-JSON-Translator](https://github.com/OnCloud125252/LLM-JSON-Translator) | An HTTP service that translates JSON content with an LLM and keeps the JSON structure |
+| [AWDL-Controller](https://github.com/OnCloud125252/AWDL-Controller) | Block AWDL from Raycast to stop Wi-Fi ping spikes on macOS |
+| [ios-settings-launcher](https://github.com/OnCloud125252/ios-settings-launcher) | Open any page of the iOS Settings app from a Shortcut |
 
-[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=Lazco-Studio&repo=VirtFusion&show_owner=true&theme=onedark)](https://github.com/Lazco-Studio/VirtFusion)
+## 🏫 Earlier Projects
 
-## [Component Manager](https://github.com/Lazco-Studio/Component-Manager)
-
-Component Manager (cm) is a sophisticated tool developed in Golang, specifically tailored for managing reusable JavaScript (JS), TypeScript (TS), and React components sourced from remote repositories.
-
-[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=Lazco-Studio&repo=Component-Manager&show_owner=true&theme=onedark)](https://github.com/Lazco-Studio/Component-Manager)
-
-## [Discord Bot Template](https://github.com/OnCloud125252/Discord-Bot-Template)
-The Discord Bot Template is a powerful starting point for creating a feature-rich Discord bot, utilizing modern slash commands.
-
-[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=OnCloud125252&repo=Discord-Bot-Template&theme=onedark)](https://github.com/OnCloud125252/Discord-Bot-Template)
-
-## [NewMD](https://github.com/NewMD-org)
-A beautiful version of Mingdao high school's timetable website.
-
-***🌟 Now available on [newmd.eu.org](https://newmd.eu.org)***
-
-[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=NewMD-org&repo=NewMD-Frontend-Next&show_owner=true&theme=onedark)](https://github.com/NewMD-org/NewMD-Frontend-Next)
-
-## [Spacedesk Viewer](https://github.com/OnCloud125252/Spacedesk-Viewer)
-A spacedesk client that can be used offline.
-
-[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=OnCloud125252&repo=Spacedesk-Viewer&theme=onedark)](https://github.com/OnCloud125252/Spacedesk-Viewer)
-
-## [Update Install](https://github.com/Update-Install)
-Easy way to install deb package for Linux distributions.
-
-[![](https://github-readme-stats.on-cloud.eu.org/api/pin/?username=Update-Install&repo=cli&show_owner=true&theme=onedark)](https://github.com/Update-Install/cli)
+| Project | What it does |
+| --- | --- |
+| [Spacedesk Viewer](https://github.com/OnCloud125252/Spacedesk-Viewer) | A spacedesk client that works offline |
+| [MingdaoSIG](https://github.com/MingdaoSIG) | A discussion platform for Mingdao High School students, built by a student team. Live at [sig.mingdao.edu.tw](https://sig.mingdao.edu.tw) |
+| [NewMD](https://github.com/NewMD-org) | A faster timetable website for Mingdao High School. Live at [newmd.eu.org](https://newmd.eu.org) |
+| [Discord Bot Template](https://github.com/OnCloud125252/Discord-Bot-Template) | A starting point for a Discord bot with slash commands |
+| [Update Install](https://github.com/Update-Install) | Install and update `.deb` packages on Linux with one command |
 
 # 🔗 Connect With Me
 
+- [Blog](https://on-cloud.tw)
 - [Discord](https://discord.com/users/755269122597585018) [![](https://dcbadge.limes.pink/api/shield/755269122597585018/?theme=default-inverted&logoColor=pink&style=flat-square)](https://discord.com/users/755269122597585018)
 - [Gravatar](https://gravatar.com/oncloud125252)
 - [Facebook](https://www.facebook.com/oncloud125252)
