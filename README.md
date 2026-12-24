@@ -12,7 +12,7 @@
   </a>
   </span>
   <a href="https://on-cloud.tw/project" target="_blank">
-    <img align="right" width="30%" src="https://github-readme-stats.on-cloud.eu.org/api/top-langs/?username=OnCloud125252&langs_count=9&theme=onedark" title="Alex's Most Used Programing Languages">
+    <img align="right" width="30%" src="https://github-readme-stats.on-cloud.eu.org/api/top-langs/?username=OnCloud125252&langs_count=9&theme=onedark" title="Alex's Most Used Programming Languages">
   </a>
   </p>
   <div>
@@ -31,15 +31,16 @@ I'm Alex, a platform and full-stack engineer from Taipei, Taiwan.
 I work on cloud infrastructure, containerized deployment, and platform reliability.
 I study Electrical Engineering at Tamkang University.
 
-Now I am the `Chief Technology Officer` @ [Lazco](https://lazco.tw) ([GitHub](https://github.com/Lazco-Corporation)).
-Lazco is a Taiwan cloud provider that runs its own network (AS131630) and its own cloud platform, Lazco Cloud.
+Now I am:
+
+- `Co-Founder & CTO` @ [Lazco](https://lazco.tw) ([GitHub](https://github.com/Lazco-Corporation)) (Jul 2026 to now): a Taiwan cloud provider that runs its own network (AS131630) and its own cloud platform, Lazco Cloud.
+- `Technical Director & Full-Stack Engineer` @ [Mingdao SIG](https://github.com/MingdaoSIG) (2023 to now): a campus community platform with more than 2,000 registered accounts.
 
 Before that:
 
-- `Platform Engineer Intern` @ [Zeabur](https://zeabur.com) (Apr to Jun 2026): database backup and restore, and multi-cloud server provisioning with Go and Kubernetes.
-- `Chief Technology Officer` @ Lazco (2022 to 2026): led technology in its early years, from the first VPS tooling to internal products.
+- `Junior Platform Engineer` @ [Zeabur](https://zeabur.com) (Mar to Jun 2026): database backup and restore, and dedicated server reinstall across cloud providers, with Go and Kubernetes.
+- `Co-Founder & CTO` @ Lazco (Feb 2023 to Mar 2026): led technology in its early years, from the first VPS tooling to internal products.
 - `Co-founder & CTO` @ PickTrip (2024 to 2025): AI travel planning, top 5% of a Y Combinator batch.
-- `Technical Director` @ [Mingdao SIG](https://github.com/MingdaoSIG) (2023 to 2025): a campus community platform for 1,000+ students and teachers.
 
 I like to trace a problem from a user report to its root cause.
 Then I turn the fix into docs, rules, and automation, so it does not happen again.
@@ -49,52 +50,51 @@ I also teach backend, security, and AI courses at school clubs and hackathon cam
 
 # [🛠 My Projects](https://on-cloud.tw/project)
 
+## ☁️ Lazco Products
+
+I design and build these with the Lazco team:
+
+| Product | What it does |
+| --- | --- |
+| [Lazco Cloud](https://cloud.lazco.tw) | A cloud platform in Taiwan with virtual machines and S3-compatible object storage. I work on the backend, billing, storage, and the Kubernetes platform |
+| [Lazco Cloud CLI](https://github.com/Lazco-Corporation/cloud-cli) | Manage Lazco Cloud resources from a terminal, a script, or an AI agent. Includes a local MCP server |
+| [Lazco Pages](https://lazco.page) | Put a static website online from a folder, a zip, or an HTML file |
+
 ## 🤖 Coding Agent Tools
 
-Extensions for the [pi](https://pi.dev) coding agent, published on npm under `@lazco`:
-
-| Extension | What it does |
+| Project | What it does |
 | --- | --- |
+| [cpa-secretguard](https://github.com/OnCloud125252/cpa-secretguard) | A CLIProxyAPI plugin that replaces secrets in model API requests with placeholders, and restores them in responses |
+| [pi-side-chat](https://github.com/Lazco-Corporation/pi-side-chat) | `/side` and `/btw` open a side chat beside the main thread |
 | [pi-rich-model-selector](https://github.com/Lazco-Corporation/pi-rich-model-selector) | A model picker with context size, price, thinking level, and key state |
 | [pi-rules](https://github.com/Lazco-Corporation/pi-rules) | Load Markdown rules into the agent context, for the whole project or for matching files |
-| [pi-side-chat](https://github.com/Lazco-Corporation/pi-side-chat) | `/side` and `/btw` open a side chat beside the main thread |
 | [pi-recap](https://github.com/Lazco-Corporation/pi-recap) | `/recap` and `/summary` show where the conversation stands, in a popup |
-| [pi-image-budget](https://github.com/Lazco-Corporation/pi-image-budget) | Keep old images from filling the provider request size limit |
 
-Other tools for coding agents:
-
-| Project | What it does |
-| --- | --- |
-| [dotagents](https://github.com/OnCloud125252/dotagents) | Skills, rules, and a global `AGENTS.md` for coding agents. Works with pi and Claude Code |
-| [cpa-secretguard](https://github.com/OnCloud125252/cpa-secretguard) | A CLIProxyAPI plugin that replaces secrets in model API requests with placeholders, and restores them in responses |
-
-## ☁️ Cloud & Infrastructure
-
-| Project | What it does |
-| --- | --- |
-| [Lazco Cloud CLI](https://github.com/Lazco-Corporation/cloud-cli) | Manage Lazco Cloud resources from a terminal, a script, or an AI agent. Includes a local MCP server |
-| [VirtFusion](https://github.com/Lazco-Corporation/VirtFusion) | A TypeScript client for the VirtFusion API. Available as the [virtfusion](https://www.npmjs.com/package/virtfusion) npm package |
-| [Component Manager](https://github.com/Lazco-Corporation/Component-Manager) | A Go CLI that manages reusable JS, TS, and React components from remote repositories |
+The `pi-*` projects are extensions for the [pi](https://pi.dev) coding agent, published on npm under `@lazco`.
 
 ## 🧰 Developer Tools
 
 | Project | What it does |
 | --- | --- |
 | [CustomRC](https://github.com/OnCloud125252/CustomRC) | Split a large `.bashrc` or `.zshrc` into modules, with a cache for fast shell startup |
-| [TempChrome](https://github.com/OnCloud125252/TempChrome) | Start Chromium with a throwaway profile that leaves no trace |
+| [TempChrome](https://github.com/OnCloud125252/TempChrome) | Start Chromium with a throwaway profile, from the terminal or Raycast |
+| [ios-settings-launcher](https://github.com/OnCloud125252/ios-settings-launcher) | Search and open any page of the iOS Settings app from a Shortcut |
 | [LLM-JSON-Translator](https://github.com/OnCloud125252/LLM-JSON-Translator) | An HTTP service that translates JSON content with an LLM and keeps the JSON structure |
-| [AWDL-Controller](https://github.com/OnCloud125252/AWDL-Controller) | Block AWDL from Raycast to stop Wi-Fi ping spikes on macOS |
-| [ios-settings-launcher](https://github.com/OnCloud125252/ios-settings-launcher) | Open any page of the iOS Settings app from a Shortcut |
 
-## 🏫 Earlier Projects
+## 🌱 Open Source Contributions
+
+| Project | Merged pull request |
+| --- | --- |
+| [spotifast](https://github.com/crmne/spotifast) | [#334](https://github.com/crmne/spotifast/pull/334): draw each script with the font that macOS itself uses |
+| [paseo](https://github.com/getpaseo/paseo) | [#2047](https://github.com/getpaseo/paseo/pull/2047): fix shortcut capture that ignored some keys |
+
+## 🏫 Where I Started
 
 | Project | What it does |
 | --- | --- |
-| [Spacedesk Viewer](https://github.com/OnCloud125252/Spacedesk-Viewer) | A spacedesk client that works offline |
-| [MingdaoSIG](https://github.com/MingdaoSIG) | A discussion platform for Mingdao High School students, built by a student team. Live at [sig.mingdao.edu.tw](https://sig.mingdao.edu.tw) |
+| [MingdaoSIG](https://github.com/MingdaoSIG) | A discussion platform for Mingdao High School, built by a student team. Live at [sig.mingdao.edu.tw](https://sig.mingdao.edu.tw) |
 | [NewMD](https://github.com/NewMD-org) | A faster timetable website for Mingdao High School. Live at [newmd.eu.org](https://newmd.eu.org) |
-| [Discord Bot Template](https://github.com/OnCloud125252/Discord-Bot-Template) | A starting point for a Discord bot with slash commands |
-| [Update Install](https://github.com/Update-Install) | Install and update `.deb` packages on Linux with one command |
+| [Spacedesk Viewer](https://github.com/OnCloud125252/Spacedesk-Viewer) | An offline desktop app adapted from the spacedesk HTML5 viewer, with more than 19,000 downloads |
 
 # 🔗 Connect With Me
 
@@ -103,8 +103,8 @@ Other tools for coding agents:
 - [Gravatar](https://gravatar.com/oncloud125252)
 - [Facebook](https://www.facebook.com/oncloud125252)
 - [Instagram](https://instagram.com/oncloud125252)
-- [Linkedin](https://www.linkedin.com/in/alex-liao-a0673b254)
-- [Email](mailto:oncloud@lazco.dev)
+- [LinkedIn](https://www.linkedin.com/in/oncloud125252)
+- [Email](mailto:onc125252@gmail.com)
 
 
   
